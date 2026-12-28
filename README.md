@@ -81,3 +81,14 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:FF69B4&height=120&section=footer" width="100%" alt="Footer wave" />
+<div align="center">
+
+## 💜 Thank You for Visiting!
+
+✨ Thanks for taking the time to explore my GitHub profile.
+
+**Let's connect, collaborate, and build something amazing together!**
+
+⭐ Feel free to explore my repositories.
+
+</div>
