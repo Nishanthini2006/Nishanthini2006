@@ -4,8 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=C850C0&center=true&vCenter=true&width=700&lines=Aspiring+Python+Full+Stack+Developer;Aspiring+AI+Engineer" alt="Aspiring Python Full Stack Developer and AI Engineer" />
 
-<a href="https://nishanthini-portfolio-blond.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Site-8E2DE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/nishanthini-j-961836412"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDloNHYxMkg0ek02IDNhMi4zIDIuMyAwIDExMCA0LjZBMi4zIDIuMyAwIDAxNiAzek0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjgtMiAzIDAgMy45IDEuOSAzLjkgNC44VjIxaC00di02LjZjMC0xLjUtLjItMi43LTEuOC0yLjdzLTEuOSAxLjEtMS45IDIuOFYyMWgtMy44eiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://nishanthini-portfolio-blond.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Site-8E2DE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a><br/>
+<a href="https://www.linkedin.com/in/nishanthini-j-961836412"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDloNHYxMkg0ek02IDNhMi4zIDIuMyAwIDExMCA0LjZBMi4zIDIuMyAwIDAxNiAzek0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjgtMiAzIDAgMy45IDEuOSAzLjkgNC44VjIxaC00di02LjZjMC0xLjUtLjItMi43LTEuOC0yLjdzLTEuOSAxLjEtMS45IDIuOFYyMWgtMy44eiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a><br/>
 <a href="mailto:nishanthinij5@gmail.com"><img src="https://img.shields.io/badge/Gmail-Mail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
