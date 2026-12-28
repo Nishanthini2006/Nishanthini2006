@@ -71,12 +71,12 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 <tr>
 <td align="center" width="33%"><a href="https://nishanthini-portfolio-blond.vercel.app/static/certificates/nptel.jpg"><img src="https://nishanthini-portfolio-blond.vercel.app/static/certificates/nptel.jpg" width="100%" alt="NPTEL Elite certificate" /></a><br/><b>NPTEL Elite</b><br/>Fundamentals of OOP</td>
 <td align="center" width="33%"><a href="https://nishanthini-portfolio-blond.vercel.app/static/certificates/infosys.png"><img src="https://nishanthini-portfolio-blond.vercel.app/static/certificates/infosys.png" width="100%" alt="Infosys Springboard certificate" /></a><br/><b>Infosys Springboard</b><br/>DSA in Python</td>
-<td align="center" width="33%"><a href="https://nishanthini-portfolio-blond.vercel.app/static/certificates/tcsion.webp"><img src="https://nishanthini-portfolio-blond.vercel.app/static/certificates/tcsion.webp" width="100%" alt="TCS iON certificate" /></a><br/><b>TCS iON</b><br/>Career Edge: Young Professional</td>
+<td align="center" width="33%"><a href="tcsion.webp"><img src="tcsion.webp" width="100%" alt="TCS iON certificate" /></a><br/><b>TCS iON</b><br/>Career Edge: Young Professional</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="https://nishanthini-portfolio-blond.vercel.app/static/certificates/tata.webp"><img src="https://nishanthini-portfolio-blond.vercel.app/static/certificates/tata.webp" width="100%" alt="Tata Group certificate" /></a><br/><b>Tata Group</b><br/>GenAI Powered Data Analytics</td>
+<td align="center" width="33%"><a href="tata.webp"><img src="tata.webp" width="100%" alt="Tata Group certificate" /></a><br/><b>Tata Group</b><br/>GenAI Powered Data Analytics</td>
 <td align="center" width="33%"><a href="https://nishanthini-portfolio-blond.vercel.app/static/certificates/wadhwani.png"><img src="https://nishanthini-portfolio-blond.vercel.app/static/certificates/wadhwani.png" width="100%" alt="Wadhwani Foundation certificate" /></a><br/><b>Wadhwani Foundation</b><br/>Problem Solving & Innovation</td>
-<td align="center" width="33%"><a href="https://nishanthini-portfolio-blond.vercel.app/static/certificates/deloitte.webp"><img src="https://nishanthini-portfolio-blond.vercel.app/static/certificates/deloitte.webp" width="100%" alt="Deloitte certificate" /></a><br/><b>Deloitte</b><br/>Technology Job Simulation</td>
+<td align="center" width="33%"><a href="deloitte.webp"><img src="deloitte.webp" width="100%" alt="Deloitte certificate" /></a><br/><b>Deloitte</b><br/>Technology Job Simulation</td>
 </tr>
 </table>
 
