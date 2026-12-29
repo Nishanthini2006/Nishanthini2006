@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,100:764BA2&height=200&section=header&text=Hello,%20I%20am%20J.Nishanthini&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Hello, I am J.Nishanthini" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,100:7B2FF7&height=200&section=header&text=Hello,%20I%20am%20J.Nishanthini&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Hello, I am J.Nishanthini" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=C850C0&center=true&vCenter=true&width=700&lines=Aspiring+Python+Full+Stack+Developer;Aspiring+AI+Engineer" alt="Aspiring Python Full Stack Developer and AI Engineer" />
 
@@ -80,7 +80,7 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,100:764BA2&height=120&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,100:7B2FF7&height=120&section=footer" width="100%" alt="Footer wave" />
 ## 💜 Thank You for Visiting!
 
 ✨ Thanks for taking the time to explore my GitHub profile.
