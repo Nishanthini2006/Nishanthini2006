@@ -82,7 +82,7 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05000A,100:2D0A5E&height=120&section=footer" width="100%" alt="Footer wave" />
 
-<h2 align="center">💜 Thank You for Visiting!</h2>
+<p align="center"><b>💜 Thank You for Visiting!</b></p>
 
 <p align="center">✨ Thanks for taking the time to explore my GitHub profile.</p>
 
