@@ -90,4 +90,3 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 
 <p align="center">⭐ Feel free to explore my repositories.</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05000A,100:2D0A5E&height=120&section=footer" width="100%" alt="Footer wave" />
