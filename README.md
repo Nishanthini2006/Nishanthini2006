@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020111,100:14285A&height=200&section=header&text=Hello,%20I%20am%20J.Nishanthini&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Hello, I am J.Nishanthini" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020111,100:14285A&height=200&section=header&text=Hello,%20I%20am%20J.Nishanthini&fontSize=42&fontColor=ffffff&fontAlignY=50" width="100%" alt="Hello, I am J.Nishanthini" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=C850C0&center=true&vCenter=true&width=700&lines=Aspiring+Python+Full+Stack+Developer;Aspiring+AI+Engineer" alt="Aspiring Python Full Stack Developer and AI Engineer" />
 
@@ -80,7 +80,7 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020111,100:14285A&height=120&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020111,100:14285A&height=120&section=footer" width="100%" alt="Footer line" />
 
 <p align="center"><b>💜 Thank You for Visiting!</b></p>
 
