@@ -82,12 +82,12 @@ I enjoy turning ideas into responsive, user-friendly web applications, and I str
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05000A,100:2D0A5E&height=120&section=footer" width="100%" alt="Footer wave" />
 
-## 💜 Thank You for Visiting!
+<h2 align="center">💜 Thank You for Visiting!</h2>
 
-✨ Thanks for taking the time to explore my GitHub profile.
+<p align="center">✨ Thanks for taking the time to explore my GitHub profile.</p>
 
-**Let's connect, collaborate, and build something amazing together!**
+<p align="center"><b>Let's connect, collaborate, and build something amazing together!</b></p>
 
-⭐ Feel free to explore my repositories.
+<p align="center">⭐ Feel free to explore my repositories.</p>
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05000A,100:2D0A5E&height=120&section=footer" width="100%" alt="Footer wave" />
